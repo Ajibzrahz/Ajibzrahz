@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Raheem Ajibona</h1>
+<h1 align="center">Hi 👋, I'm Ajibona Raheem</h1>
 
 <h3 align="center">Junior Backend Developer | Node.js & TypeScript</h3>
 
